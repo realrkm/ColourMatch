@@ -1,0 +1,51 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Outer spectrophotometer precision ring -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,23 A31,31 0 1,1 53.99,23 Z"
+        android:strokeColor="#FF3B4252"
+        android:strokeWidth="2.2" />
+
+    <!-- Top, Right, Bottom, Left reticle ticks -->
+    <path
+        android:pathData="M54,18 L54,24 M54,84 L54,90 M18,54 L24,54 M84,54 L90,54"
+        android:strokeColor="#FFE5E7EB"
+        android:strokeLineCap="round"
+        android:strokeWidth="2.4" />
+
+    <!-- 120-degree tri-swatch prism inside safe zone (radius 22 around center 54,54) -->
+    <!-- Top-left / Sage Eucalyptus (#7FA89B) -->
+    <path
+        android:fillColor="#FF7FA89B"
+        android:pathData="M54,54 L54,32 A22,22 0 0,0 34.95,65 Z" />
+
+    <!-- Top-right / Warm Terracotta (#D47259) -->
+    <path
+        android:fillColor="#FFD47259"
+        android:pathData="M54,54 L73.05,65 A22,22 0 0,0 54,32 Z" />
+
+    <!-- Bottom / Slate Cobalt (#4C6B8A) -->
+    <path
+        android:fillColor="#FF4C6B8A"
+        android:pathData="M54,54 L34.95,65 A22,22 0 0,0 73.05,65 Z" />
+
+    <!-- Subtle separator lines between swatches -->
+    <path
+        android:pathData="M54,54 L54,32 M54,54 L73.05,65 M54,54 L34.95,65"
+        android:strokeColor="#FF0E1014"
+        android:strokeLineCap="round"
+        android:strokeWidth="2" />
+
+    <!-- Center spectrophotometer lens / sampling dot -->
+    <path
+        android:fillColor="#FF0E1014"
+        android:pathData="M54,45 A9,9 0 1,1 53.99,45 Z" />
+    <path
+        android:fillColor="#FFF4F5F7"
+        android:pathData="M54,48.5 A5.5,5.5 0 1,1 53.99,48.5 Z" />
+</vector>
