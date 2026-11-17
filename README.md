@@ -29,6 +29,27 @@ ColourMatch turns your Android camera into a portable color-matching and interio
   - Export any swatch, harmony, or mood board as a **PNG Palette Card**, **PDF Spec Sheet**, or **Adobe Swatch Exchange (`.ase`)** file.
 - **Color-Neutral Studio UI**
   - Custom Studio Dark (`#0E1014`) and Studio Light (`#F7F8FA`) themes with **Material You dynamic color disabled** so UI tinting never skews color perception.
+- **In-App Use Cases & Studio Presets Modal**
+  - Accessible via the **Use Cases** pill in the studio bar, providing 6 ready-to-apply interior design presets with one-tap **Preview Wall** and **Save Board** actions.
+
+---
+
+## Ideal Use Cases & Studio Presets
+
+ColourMatch ships with 6 curated workflows built directly into the **Use Cases & Presets** modal:
+
+1. **Organic Living Room (60-30-10)** — *Room Palette*
+   - Balance `60%` warm greige walls (`SW 7029 Agreeable Gray · #D1CBC1`), `30%` muted sage (`SW 6204 Sea Salt · #9CAFA9`), and `10%` terracotta accent (`SW 7701 Cavern Clay · #AA6F59`).
+2. **North-Facing Room Warmth Check** — *Lighting Check*
+   - Counteract cool northern daylight by comparing `SW 7008 Alabaster` (`#EDEAE0`) and `BM OC-45 Swiss Coffee` (`#EAE6DC`) across **2700K / 4000K / 6500K** and **Matte / Eggshell** sheen before purchasing paint.
+3. **Dramatic Accent Wall & Crisp Trim** — *Wall Preview*
+   - Tap a wall in the Visualizer with `BM HC-154 Hale Navy` (`#3E4A59`) paired against `BM OC-65 Chantilly Lace` (`#F5F6F2`) trim and use **Hold-to-Compare** to evaluate contrast.
+4. **Fabric, Rug & Sofa Color Match** — *Camera Match*
+   - Calibrate white balance on a sheet of paper, point the camera reticle at upholstery, rugs, or wood flooring, freeze the reading, and pull the closest **CIEDE2000** paint matches.
+5. **Kitchen Cabinetry & Linen Balance** — *Wall Preview*
+   - Preview `SW 9130 Evergreen Fog` (`#8D968A`) cabinetry with `SW 7005 Pure White` (`#EFEFE9`) walls and `SW 7069 Iron Ore` (`#434341`) hardware.
+6. **Designer & Contractor Spec Handoff** — *Client Handoff*
+   - Generate a structured Room Mood Board (`SW 7036 Accessible Beige`, `SW 7048 Urbane Bronze`, `SW 6244 Naval`) and export as a **PNG palette card**, **PDF spec sheet**, or **Adobe `.ASE` swatch file**.
 
 ---
 
